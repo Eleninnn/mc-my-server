@@ -9,7 +9,7 @@ This repository contains reference guides and documentation for the **MY-SMP Min
 - **Cracked Bedrock:** `3337`
 - **Premium Bedrock:** `3336`
 - **Location:** Malaysia
-- **Version:** `1.21.11 - 26.2`
+- **Java Version:** `1.21.11 - 26.2`
 - **Bedrock Version:** `26.4+`
 
 *(**note:** different clients for java might or might not need the :3333)*
