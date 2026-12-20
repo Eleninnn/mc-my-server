@@ -7,17 +7,19 @@ for instance, the Low punishment which is Mute or Jail, and the Mild punishment 
 
 <h2>Low</h2>
 <ul>
-<li>Directed Racial/Basic Slurs:5-15 Minutes Max, *Jail/Mute* </li>
-<li>Undirected Racial/Basic Slurs:5-7 Minutes Max *Jail/Mute* </li>
-<li>Disrespecting Staffs/Admin/Dev:7-10 Minutes Max *Jail/Mute* </li>
-<li>Sexist/Rape Jokes:1 Hour Max *Jail & Mute* </li>
-<li>Caught Cheating:20-30 minutes *Jailed & Questioned, Warned If First Time* </li>
-<li>Using An Inappropriate Name/Skin:15 Minutes *Jailed And Warned* </li>
+<li>Directed Racial/Basic Slurs: 5-15 Minutes Max, <code>Jail/Mute</code> </li>
+<li>Undirected Racial/Basic Slurs: 5-7 Minutes Max <code>Jail/Mute</code> </li>
+<li>Disrespecting Staffs/Admin/Dev: 7-10 Minutes Max <code>Jail/Mute</code> </li>
+<li>Sexist/Rape Jokes: 1 Hour Max <code>Jail & Mute</code> </li>
+<li>Caught Cheating: 20-30 minutes <code>Jailed & Questioned, Warned If First Time</code> </li>
+<li>Using An Inappropriate Name/Skin: 15 Minutes <code>Jailed And Warned</code> </li>
+<li>Offensive/Disrespectful Words Towards Other Players: 5 Minutes <code>Jail/Mute</code> </li>
+<li>Spamming: 5 Minutes <code>Mute</code> </li>
 </ul>
 
 <h2>Mild</h2>
 <ul>
-<li>Using An Inappropriate Name/Skin **Second Time After Being Warned** : *Kick* </li>
+<li>Using An Inappropriate Name/Skin (Second Time After Being Warned): <code>Kick</code> </li>
 <li></li>
 <li></li>
 <li></li> 
@@ -27,14 +29,14 @@ for instance, the Low punishment which is Mute or Jail, and the Mild punishment 
 
 <h2>Serious</h2>
 <ul>
-<li>Flooding The Server *Ban* </li>
-<li>Making A Lagging Machine *Ban* </li>
-<li>Caught Cheating **Second Time After Being Warned**: *Ban* </li>
+<li>Flooding The Server <code>Ban</code> </li>
+<li>Making A Lagging Machine <code>Ban</code> </li>
+<li>Caught Cheating **Second Time After Being Warned**: <code>Ban</code> </li>
 <li></li> 
 <li></li>
  
 </ul>
-
+Quick Note:<code>BanIp</code> is usually when the player created an alt after being banned
 
 
 <h1>Who delivers these punishments?</h1>
