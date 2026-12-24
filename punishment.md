@@ -1,5 +1,5 @@
 <h1>Why does punishments exist?</h1>
-it is mainly for players who had broken a rule, and for players who had used hacks, racial slurs, rape jokes, and more on irrelevant and appears unfunny/offensive/disrespectful towards others,
+it is mainly for players who had broken a rule, and for players who had used hacks, racial slurs, rape jokes, and more on irrelevant and appears unfunny/offensive/disrespectful towards others, and we're trying to create a better community for MySmp, so almost all age groups can play and have fun,
 <h1>What are the punishment for each offenses?</h1>
 The Offenses varies on 3 types, and if the same offense is repeated there will be a special rule towards it
 <h1>What does the punishment Variants varies in?</h1>
@@ -24,14 +24,14 @@ for instance, the Low punishment which is Mute or Jail, and the Mild punishment 
 <li></li>
 <li></li> 
 <li></li>
- 
-</ul>
+ </ul>
+Quick Note: <code>Freeze</code> is used to restrain a player, when the player is doing something illegal, to avoid more damages a <code>Freeze</code> is needed
 
 <h2>Serious</h2>
 <ul>
 <li>Flooding The Server <code>Ban</code> </li>
 <li>Making A Lagging Machine <code>Ban</code> </li>
-<li>Caught Cheating **Second Time After Being Warned**: <code>Ban</code> </li>
+<li>Caught Cheating (Second Time After Being Warned): <code>Ban</code> </li>
 <li></li> 
 <li></li>
  
