@@ -25,6 +25,8 @@ This repository contains reference guides and documentation for the **MY-SMP Min
 | [Teams Guide](teams.md) | Leader Commands, Member Commands, price for making a team |
 | [VotePoints Guide](vote_points.md) | VotePoints, Exchanging, Full 6 link to vote |
 | [Lifesteal Guide](life-steal.md) | Lifesteal Requirements, Maximum hearts, Reasons for separating |
+| [Punishment Guide](punishment.md) | Certain Punishments Times, Different Levels of a punishment, |
+
 ## Quick Links
 
 - **Website:** https://my-net.asia/
