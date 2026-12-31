@@ -36,10 +36,10 @@ Get enough gear and start killing the Ender Dragons and Wardens each kill of one
 
 <li>"/team permission (add/remove) (permission)"</li>
 
-
+<li>"/team name (name) (changing names)</li>
 
 </ul>
-
+Team Permissions for Managers:
 <h2>What are the commands for Team Members?</h2>
 
 <ul>
@@ -51,8 +51,8 @@ Get enough gear and start killing the Ender Dragons and Wardens each kill of one
 
 <li>"/team list"</li>
 
-<li>"allychat (or /ac) only if your teams have allies,"</li>
-  
+<li>"/allychat (or /ac) only if your teams have allies,"</li>
+
 </ul>
 
 these commands mainly is used by players who are in a team or own a team, 
