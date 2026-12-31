@@ -42,4 +42,5 @@ Quick Note:<code>BanIp</code> is usually when the player created an alt after be
 <h1>Who delivers these punishments?</h1>
 the players who deliver these punishments are Junior Staffs, Senior Staffs, or the Admin himself 
 
-Note:This File Will Be Updated Regularly When Newer Punishments Are Confirmed
+
+`Note:This File Will Be Updated Regularly When Newer Punishments Are Confirmed`
