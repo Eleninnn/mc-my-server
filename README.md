@@ -34,7 +34,7 @@ This repository contains reference guides and documentation for the **MY-SMP Min
 - **FAQ:** https://my-net.asia/faq
 - **Staff:** https://my-net.asia/staff
 - **Discord:** https://discord.my-net.asia/
-
+- **Reddit** https://www.reddit.com/r/malaysians/s/8ZeHHa7oDJ
 ## In-Game Help
 
 Use `/helps` in-game to access the server help menu.
