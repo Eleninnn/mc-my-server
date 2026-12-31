@@ -39,7 +39,9 @@ Get enough gear and start killing the Ender Dragons and Wardens each kill of one
 <li>"/team name (name) (changing names)</li>
 
 </ul>
-Team Permissions for Managers:
+
+Team Permissions for Managers:**INVITE**(*inviting other players*) **RELATIONS**(*adding & removing allies*) **KICK**(*kicking players inside team*) **WARPS**(*adding warps for all members to access*) **HOME**(*adding team home*) **PVP**(*enable/disable pvp between team members*)
+
 <h2>What are the commands for Team Members?</h2>
 
 <ul>
